@@ -1,0 +1,16 @@
+[package]
+name = "hexdump"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "hexdump"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+atty = "0.2"
+clap = { version = "4", features = ["derive"] }
+
+[dev-dependencies]
+tempfile = "3"
